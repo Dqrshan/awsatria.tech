@@ -104,16 +104,6 @@ export const teams = {
       },
     },
     {
-      name: "C Yogeetha",
-      role: "Full-Stack Developer",
-      image: "/team/yogeetha.webp",
-      socials: {
-        github: "gitGojo",
-        linkedin: "c-yogeetha",
-        instagram: "yogee._.tha",
-      },
-    },
-    {
       name: "Dushyanth Yadav V",
       role: "Systems Architecture Developer",
       image: "/team/dushyanth.webp",
