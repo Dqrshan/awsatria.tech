@@ -73,17 +73,6 @@ export const teams = {
         instagram: "mr_maddzz__",
       },
     },
-    {
-      name: "B C H Benjamin",
-      role: "Technical & Development Lead",
-      image: "/team/benjamin.webp",
-      socials: {
-        github: "bchbenjamin",
-        linkedin: "bchbenjamin",
-        twitter: "bchbenjamin_",
-        instagram: "bchbenjamin",
-      },
-    },
   ],
   Team: [
     {
