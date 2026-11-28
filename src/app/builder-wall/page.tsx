@@ -5,7 +5,7 @@ import {
   builderWallPostsByEventId,
   resolveBuilderWallPosts,
 } from "@/lib/builder-wall-data";
-import { getEventsCatalog } from "@/lib/meetup-events";
+import { getBuilderWallMeetupEvents } from "@/lib/builder-wall-events";
 
 export const metadata: Metadata = {
   title: "The Builder Wall | AWS Student Builder Group Atria",
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 export default async function BuilderWallPage() {
-  const meetupEvents = await getEventsCatalog();
+  const meetupEvents = await getBuilderWallMeetupEvents();
   const events = [
     ...meetupEvents.map((event) => ({
       id: event.id,
