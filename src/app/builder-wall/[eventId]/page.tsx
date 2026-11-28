@@ -6,7 +6,7 @@ import {
   builderWallPostsByEventId,
   resolveBuilderWallPosts,
 } from "@/lib/builder-wall-data";
-import { getEventsCatalog } from "@/lib/meetup-events";
+import { getBuilderWallMeetupEvents } from "@/lib/builder-wall-events";
 
 export const metadata: Metadata = {
   title: "Event Posts | The Builder Wall",
@@ -39,7 +39,7 @@ export default async function BuilderWallEventPage({
     );
   }
 
-  const events = await getEventsCatalog();
+  const events = await getBuilderWallMeetupEvents();
   const event = events.find((meetupEvent) => meetupEvent.id === routeId);
 
   if (!event) notFound();

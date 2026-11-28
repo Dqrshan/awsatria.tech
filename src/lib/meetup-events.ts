@@ -149,13 +149,20 @@ async function fetchMeetupGql(operationName: string, variables: any, query: stri
     });
 
     if (!response.ok) {
-      throw new Error(`Meetup GQL request failed: ${response.statusText}`);
+      console.warn(`Meetup ${operationName} returned HTTP ${response.status}.`);
+      return [];
     }
 
     const json = await response.json();
-    return json.data?.groupByUrlname?.events?.edges?.map((edge: any) => edge.node) || [];
+    const edges = json.data?.groupByUrlname?.events?.edges;
+    if (!Array.isArray(edges)) {
+      console.warn(`Meetup ${operationName} returned no event data.`);
+      return [];
+    }
+
+    return edges.map((edge) => edge.node);
   } catch (error) {
-    console.error(`Error fetching Meetup ${operationName}:`, error);
+    console.warn(`Unable to fetch Meetup ${operationName}:`, error);
     return [];
   }
 }
