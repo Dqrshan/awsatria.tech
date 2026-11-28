@@ -36,14 +36,14 @@ const LINKEDIN_COMPANY_SLUG = "aws-sbg-at-atria-inst-of-tech";
 // Last-known-good values (measured 2026-09-20). Used only when a live
 // fetch fails, so the hero never shows 0/missing data.
 const FALLBACKS = {
-  meetup: 345,
-  instagram: 147,
-  linkedin: 208,
+  meetup: 478,
+  instagram: 189,
+  linkedin: 472,
 };
 
 // WhatsApp has no public count — update this when the group size changes,
 // or set the WHATSAPP_MEMBERS env var (takes precedence).
-const WHATSAPP_MEMBERS_FALLBACK = 410;
+const WHATSAPP_MEMBERS_FALLBACK = 960;
 
 const DESKTOP_UA =
   "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36";
